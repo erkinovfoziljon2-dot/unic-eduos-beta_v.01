@@ -9,5 +9,8 @@
     "build": "npm --prefix unic-eduos-beta_v.01 run build",
     "start": "npm --prefix unic-eduos-beta_v.01 run start",
     "lint": "npm --prefix unic-eduos-beta_v.01 run lint"
+  },
+  "dependencies": {
+    "lucide-react": "^1.27.0"
   }
 }
