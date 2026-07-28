@@ -1,0 +1,13 @@
+{
+  "name": "unic-eduos-beta.v.01-root",
+  "private": true,
+  "workspaces": [
+    "unic-eduos-beta_v.01"
+  ],
+  "scripts": {
+    "dev": "npm --prefix unic-eduos-beta_v.01 run dev",
+    "build": "npm --prefix unic-eduos-beta_v.01 run build",
+    "start": "npm --prefix unic-eduos-beta_v.01 run start",
+    "lint": "npm --prefix unic-eduos-beta_v.01 run lint"
+  }
+}
